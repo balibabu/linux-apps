@@ -1,10 +1,14 @@
 -- > nano ~/.bashrc
+add this in bashrc
+if [ -f ~/.bash_aliases ]; then
+    . ~/.bash_aliases
+fi
 
-construct your line like below and add it to the file
+add your aliases in: nano ~/.bash_aliases
 
 alias myenv='source /home/lappy/Documents/myenv/bin/activate'
 alias share='myenv; cd /home/lappy/Workspace/2025/utility/file-share/; python3 app.py'
 alias clip='myenv; python3 /home/lappy/Workspace/2025/utility/clipshare/app.py'
-alias scr='scrcpy -S -K'
+alias scr='/home/bantu/workspace/projects/linux-apps/shell-script/scrcpy.sh'
 alias off='sudo /sbin/poweroff'
 alias vpn='cd /home/lappy/Documents/; sudo openvpn --config vpn.ovpn'
